@@ -247,6 +247,10 @@ from = "/ressources/publications/2025-06-20-parole-publique-la-serie-n-1/index.h
 to = "/ressources/publications/2025-06-20-parole-publique-la-serie-episode-1/"
 
 [[redirects]]
+from = "/ressources/publications/2023-11-06-candidatures-au-conseil-dadministration/index.html"
+to = "/ressources/publications/2026-12-04-candidatures-au-conseil-dadministration/"
+
+[[redirects]]
 from = "/equipe/alain-cariou/index.html"
 to = "/personnes/alain-cariou/"
 
@@ -308,7 +312,7 @@ to = "/agenda/2024/le-chaud-et-le-froid-avec-laure-salvaing/"
 
 [[redirects]]
 from = "/ressources/publications/2023-11-06-test-ca/index.html"
-to = "/ressources/publications/2023-11-06-candidatures-au-conseil-dadministration/"
+to = "/ressources/publications/2026-12-04-candidatures-au-conseil-dadministration/"
 
 [[redirects]]
 from = "/ressources/actualite/index.html"
